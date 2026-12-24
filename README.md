@@ -7,6 +7,10 @@ Projects challenge.
 Content cards smoothly slide into view from alternating
 directions as users scroll through the page.
 
+## Live Demo
+
+[View Live Demo](https://renz100x.github.io/day-06-scroll-animation/)
+
 ## Features
 
 - Scroll-triggered animations
